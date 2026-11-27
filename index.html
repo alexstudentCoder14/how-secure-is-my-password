@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Secure Is My Password?</title>
+    <!-- Make sure your CSS file is named style.css in the same folder -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section" id="heroBg">
+        <h1>How Secure Is My Password?</h1>
+        <p class="subtitle">
+            <span class="badge-icon">✓</span>
+            The #1 Password Strength Tool. Trusted and used by millions.
+        </p>
+
+        <div class="input-group">
+            <input type="password" id="passwordInput" placeholder="Enter a password..." autocomplete="off">
+            <button type="button" class="toggle-btn" id="toggleVisibility">Show</button>
+        </div>
+
+        <div class="meter-container">
+            <div class="meter-bar" id="meterBar"></div>
+        </div>
+
+        <div class="main-result-text" id="mainResultText" style="display: none;">
+            <p>It would take a computer about</p>
+            <h2 id="timeDisplay">0 seconds</h2>
+            <p>to crack your password</p>
+        </div>
+    </header>
+
+    <section class="matrix-section">
+        <div class="matrix-container">
+            <h2>Exact Crack-Time Breakdown by Hardware Tier</h2>
+            <div class="matrix-grid">
+                <div class="matrix-card">
+                    <div class="hardware-icon">👤</div>
+                    <h4>Human Operator</h4>
+                    <p class="speed-label">Manual testing (1 guess every 2s)</p>
+                    <div class="hardware-time" id="timeHuman">0 seconds</div>
+                </div>
+
+                <div class="matrix-card">
+                    <div class="hardware-icon">💻</div>
+                    <h4>Standard Desktop</h4>
+                    <p class="speed-label">Home consumer PC (100M guesses/s)</p>
+                    <div class="hardware-time" id="timePC">0 seconds</div>
+                </div>
+
+                <div class="matrix-card">
+                    <div class="hardware-icon">🖥</div>
+                    <h4>Supercomputer Fleet</h4>
+                    <p class="speed-label">Enterprise server matrix (100T guesses/s)</p>
+                    <div class="hardware-time" id="timeSuper">0 seconds</div>
+                </div>
+
+                <div class="matrix-card">
+                    <div class="hardware-icon">⚛</div>
+                    <h4>Quantum Compute Array</h4>
+                    <p class="speed-label">Grover's Quadratic Speedup (√N)</p>
+                    <div class="hardware-time" id="timeQuantum">0 seconds</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="grid-container">
+        <div class="card">
+            <h3>Keep Passwords Safe</h3>
+            <p>Keep your passwords secure locally and evaluate strength parameters instantly.</p>
+            <button type="button" class="card-btn" id="genBtn">Generate Strong Password ➔</button>
+        </div>
+
+        <div class="card">
+            <h3>Browse Securely</h3>
+            <p>Ensure your operational workflows stay isolated from potential online network tracking elements.</p>
+            <a href="#" class="card-link">Learn Security Standards ➔</a>
+        </div>
+
+        <div class="card">
+            <h3>Set Up Monitoring</h3>
+            <p>Analyze complexity variations based on cryptographic entropy tables.</p>
+            <a href="#" class="card-link">View Documentation ➔</a>
+        </div>
+
+        <div class="card">
+            <h3>Encrypt Passwords</h3>
+            <p>Local transformations secure variables directly within standard local browser runtime structures.</p>
+            <a href="#" class="card-link">Review Security Policy ➔</a>
+        </div>
+    </section>
+
+    <div class="feedback-wrapper">
+        <ul class="feedback" id="feedbackList"></ul>
+    </div>
+
+    <!-- Make sure your JS file is named script.js in the same folder -->
+    <script src="script.js"></script>
+</body>
+</html>
